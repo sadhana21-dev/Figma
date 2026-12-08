@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Register for Gather — a day of ideas, creativity and connection." />
+  <title>Gather 2026 — Event Registration</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+    :root{--ink:#17251f;--muted:#6d7b73;--paper:#f6f7f2;--white:#fff;--green:#245b45;--lime:#d9f078;--line:#e5e9e1;--shadow:0 24px 70px rgba(28,48,37,.10)}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
+    a{color:inherit;text-decoration:none} button,input,select{font:inherit}
+    .topbar{height:78px;display:flex;align-items:center;justify-content:space-between;max-width:1180px;margin:auto;padding:0 28px}
+    .brand{display:flex;align-items:center;gap:10px;font:800 22px Manrope,sans-serif;letter-spacing:-1px}.brand-mark{width:30px;height:30px;border-radius:10px;background:var(--green);display:grid;place-items:center;color:var(--lime);font-size:17px}
+    .nav{display:flex;gap:32px;color:#58675e;font-size:14px}.nav a:hover{color:var(--green)}.nav-cta{background:var(--green);color:white;padding:12px 20px;border-radius:999px;font-weight:700;font-size:13px}
+    .hero{max-width:1180px;margin:26px auto 0;padding:0 28px}.hero-card{min-height:440px;border-radius:30px;overflow:hidden;position:relative;background:linear-gradient(110deg,rgba(12,35,26,.88),rgba(20,53,39,.68)),radial-gradient(ellipse at 80% 20%,#9eae69 0%,transparent 32%),linear-gradient(135deg,#274d3c,#122a21);color:white;display:flex;align-items:center;padding:64px 7%;isolation:isolate}
+    .hero-card:before,.hero-card:after{content:"";position:absolute;z-index:-1;border:1px solid rgba(221,240,167,.23);border-radius:50%;width:460px;height:460px;right:6%;top:-120px}.hero-card:after{width:330px;height:330px;right:11%;top:-55px;background:radial-gradient(circle at 40% 45%,rgba(217,240,120,.26),transparent 65%)}
+    .hero-content{max-width:650px}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--lime);font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase}.eyebrow:before{content:"";width:25px;height:1px;background:var(--lime)}
+    h1{font:800 clamp(48px,7vw,82px)/.98 Manrope,sans-serif;letter-spacing:-5px;margin:24px 0 18px}.hero p{font-size:17px;line-height:1.7;color:#e0e9e2;max-width:520px;margin:0}.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:32px;color:#f0f4ee;font-size:13px}.hero-meta span{display:flex;align-items:center;gap:9px}.hero-meta b{color:var(--lime);font-size:16px}
+    .intro{max-width:1180px;margin:68px auto 30px;padding:0 28px;display:flex;justify-content:space-between;align-items:end;gap:30px}.intro small{color:var(--green);font-weight:700;letter-spacing:1.7px;text-transform:uppercase}.intro h2{font:800 clamp(28px,4vw,42px) Manrope,sans-serif;letter-spacing:-2px;margin:10px 0 0}.intro p{max-width:400px;color:var(--muted);line-height:1.7;margin:0 0 4px}
+    .main{max-width:1180px;margin:0 auto 90px;padding:0 28px;display:grid;grid-template-columns:1fr 390px;gap:28px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:0 8px 35px rgba(31,52,40,.035)}.panel h3{font:800 21px Manrope,sans-serif;letter-spacing:-.6px;margin:0}.step{display:flex;align-items:center;gap:12px;margin-bottom:26px}.step-num{width:32px;height:32px;display:grid;place-items:center;background:#eff4e8;color:var(--green);border-radius:50%;font-weight:800;font-size:13px}.step p{color:var(--muted);font-size:13px;margin:4px 0 0}
+    .ticket-list{display:grid;gap:12px;margin-bottom:30px}.ticket{border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;transition:.2s}.ticket:hover{border-color:#9eb58a}.ticket.selected{border:2px solid var(--green);background:#f7faef;padding:17px}.ticket-left{display:flex;align-items:center;gap:13px}.ticket input{accent-color:var(--green);width:17px;height:17px}.ticket strong{display:block;font-size:14px}.ticket small{display:block;color:var(--muted);font-size:12px;margin-top:5px}.price{font:800 20px Manrope,sans-serif;white-space:nowrap}.price small{font:500 11px 'DM Sans';color:var(--muted)}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:12px;font-weight:700;color:#425148}.field input,.field select{width:100%;height:48px;border:1px solid #dfe5dc;border-radius:11px;padding:0 14px;color:var(--ink);background:white;outline:none;transition:.2s}.field input:focus,.field select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(36,91,69,.1)}.field input::placeholder{color:#aab3ac}.hint{font-size:11px;color:#89958d;margin-top:-3px}
+    .terms{display:flex;gap:10px;align-items:flex-start;color:var(--muted);font-size:12px;line-height:1.6;margin:22px 0}.terms input{margin-top:3px;accent-color:var(--green)}.terms a{color:var(--green);text-decoration:underline}
+    .submit{border:0;background:var(--green);color:white;width:100%;padding:16px 20px;border-radius:12px;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;transition:.2s}.submit:hover{background:#174632;transform:translateY(-1px)}.submit span{color:var(--lime);font-size:18px}.secure{text-align:center;color:#8a968e;font-size:11px;margin:13px 0 0}
+    .summary{position:sticky;top:24px;background:#1e4434;color:white;border-radius:24px;padding:30px;overflow:hidden}.summary:after{content:"✳";position:absolute;right:-12px;top:-36px;font-size:150px;color:rgba(217,240,120,.08)}.summary>*{position:relative;z-index:1}.summary-label{font-size:11px;text-transform:uppercase;letter-spacing:1.6px;color:var(--lime);font-weight:700}.summary h3{font:800 24px Manrope,sans-serif;margin:10px 0 22px;letter-spacing:-1px}.summary-line{display:flex;justify-content:space-between;gap:12px;color:#dce7df;font-size:13px;margin:15px 0}.summary-line strong{color:white;text-align:right}.summary hr{border:0;border-top:1px solid rgba(255,255,255,.17);margin:22px 0}.total{display:flex;justify-content:space-between;align-items:end}.total span{font-size:13px;color:#dce7df}.total strong{font:800 32px Manrope,sans-serif;color:var(--lime)}.summary-note{font-size:11px;color:#bdcec2;line-height:1.6;margin:18px 0 0}.perks{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.17)}.perks div{display:flex;gap:9px;color:#dce7df;font-size:12px;margin:11px 0}.perks b{color:var(--lime)}
+    .footer{border-top:1px solid var(--line);padding:25px 28px;color:#87938b;font-size:12px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .toast{display:none;padding:15px 17px;border-radius:12px;background:#edf6e7;color:#245b45;font-size:13px;margin-bottom:18px}.toast.show{display:block}.toast.error{background:#fff0ed;color:#a43e2e}
+    @media(max-width:850px){.main{grid-template-columns:1fr}.summary{position:static;grid-row:1}.intro{align-items:start;flex-direction:column;margin-top:48px}.hero-card{min-height:400px}.nav{gap:16px}}
+    @media(max-width:560px){.topbar{height:68px;padding:0 18px}.nav a:not(.nav-cta){display:none}.hero{padding:0 14px;margin-top:12px}.hero-card{padding:42px 25px;min-height:440px;border-radius:22px}.hero h1{letter-spacing:-3px}.hero p{font-size:15px}.hero-meta{gap:14px;flex-direction:column}.intro{padding:0 20px}.main{padding:0 14px;gap:16px}.panel,.summary{padding:23px;border-radius:20px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.ticket{padding:14px}.ticket.selected{padding:13px}.price{font-size:18px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Gather home"><span class="brand-mark">✳</span> gather<span style="color:#8da26b">.</span></a>
+    <nav class="nav" aria-label="Main navigation"><a href="#about">About</a><a href="#tickets">Tickets</a><a href="#register">Register</a><a class="nav-cta" href="#register">Get your pass ↗</a></nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-card">
+        <div class="hero-content">
+          <div class="eyebrow">The ideas & people festival</div>
+          <h1>Make room<br>for wonder.</h1>
+          <p>A one-day gathering for curious minds, bold ideas and meaningful connections. Come for the inspiration. Leave with a new perspective.</p>
+          <div class="hero-meta"><span><b>◷</b> Saturday, 18 July 2026</span><span><b>⌖</b> The Greenhouse, Chennai</span><span><b>✳</b> 9:00 AM – 6:00 PM</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div><small>Your day, well spent</small><h2>One room. Many possibilities.</h2></div>
+      <p>Hear fresh perspectives, meet people who move ideas forward, and make a little space for what’s next.</p>
+    </section>
+
+    <section class="main" id="register">
+      <div class="panel">
+        <div id="notice" class="toast" role="status" aria-live="polite"></div>
+        <div class="step" id="tickets"><span class="step-num">01</span><div><h3>Choose your pass</h3><p>Pick the experience that feels right for you.</p></div></div>
+        <div class="ticket-list">
+          <label class="ticket selected"><span class="ticket-left"><input type="radio" name="ticket" value="Standard" data-price="799" checked><span><strong>Standard Pass</strong><small>All talks · Community access · Refreshments</small></span></span><span class="price">₹799</span></label>
+          <label class="ticket"><span class="ticket-left"><input type="radio" name="ticket" value="Student" data-price="499"><span><strong>Student Pass</strong><small>All talks · Student networking · Refreshments</small></span></span><span class="price">₹499</span></label>
+          <label class="ticket"><span class="ticket-left"><input type="radio" name="ticket" value="VIP" data-price="1499"><span><strong>VIP Pass</strong><small>Priority seating · Speaker meet-up · Goodie bag</small></span></span><span class="price">₹1,499</span></label>
+        </div>
+
+        <div class="step"><span class="step-num">02</span><div><h3>Your details</h3><p>Tell us who’s joining the gathering.</p></div></div>
+        <form id="registrationForm" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="firstName">First name *</label><input id="firstName" name="firstName" placeholder="e.g. Aanya" autocomplete="given-name" required></div>
+            <div class="field"><label for="lastName">Last name *</label><input id="lastName" name="lastName" placeholder="e.g. Sharma" autocomplete="family-name" required></div>
+            <div class="field full"><label for="email">Email address *</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required></div>
+            <div class="field"><label for="phone">Phone number *</label><input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel" required></div>
+            <div class="field"><label for="quantity">Number of passes</label><select id="quantity" name="quantity"><option value="1">1 pass</option><option value="2">2 passes</option><option value="3">3 passes</option><option value="4">4 passes</option><option value="5">5 passes</option></select></div>
+            <div class="field full"><label for="interest">What are you most excited about? <span style="font-weight:400;color:#89958d">(optional)</span></label><select id="interest" name="interest"><option value="">Choose an interest</option><option>Creative talks & ideas</option><option>Meeting new people</option><option>Workshops & learning</option><option>All of the above</option></select></div>
+          </div>
+          <label class="terms"><input id="agree" type="checkbox" required><span>I agree to the event terms and understand that my registration details will be used to manage my attendance.</span></label>
+          <button class="submit" type="submit">Complete registration <span>↗</span></button>
+          <p class="secure">⌑ &nbsp;Your details are kept safe and secure.</p>
+        </form>
+      </div>
+
+      <aside class="summary" aria-label="Order summary">
+        <div class="summary-label">Your reservation</div><h3>The Gather experience</h3>
+        <div class="summary-line"><span>Event date</span><strong>18 Jul 2026</strong></div>
+        <div class="summary-line"><span>Time</span><strong>9 AM – 6 PM</strong></div>
+        <div class="summary-line"><span>Pass type</span><strong id="summaryTicket">Standard Pass</strong></div>
+        <div class="summary-line"><span>Quantity</span><strong id="summaryQty">1</strong></div>
+        <hr>
+        <div class="total"><span>Total amount</span><strong id="total">₹799</strong></div>
+        <p class="summary-note">This is a demo registration experience. No payment is collected and no information is sent to a server.</p>
+        <div class="perks"><div><b>✳</b> A full day of inspiring sessions</div><div><b>✳</b> New connections & conversations</div><div><b>✳</b> A little something to take home</div></div>
+      </aside>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-inner"><span>© 2026 Gather. Made for curious minds.</span><span>Come curious. Leave connected. ✳</span></div></footer>
+
+  <script>
+    const ticketInputs = document.querySelectorAll('input[name="ticket"]');
+    const quantityInput = document.getElementById('quantity');
+    const summaryTicket = document.getElementById('summaryTicket');
+    const summaryQty = document.getElementById('summaryQty');
+    const totalEl = document.getElementById('total');
+    const notice = document.getElementById('notice');
+
+    function updateSummary(){
+      const selected = document.querySelector('input[name="ticket"]:checked');
+      const quantity = Number(quantityInput.value);
+      const price = Number(selected.dataset.price);
+      summaryTicket.textContent = selected.value === 'Student' ? 'Student Pass' : selected.value + ' Pass';
+      summaryQty.textContent = quantity;
+      totalEl.textContent = new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(price * quantity);
+      document.querySelectorAll('.ticket').forEach(label => label.classList.toggle('selected', label.querySelector('input').checked));
+    }
+    ticketInputs.forEach(input => input.addEventListener('change', updateSummary));
+    quantityInput.addEventListener('change', updateSummary);
+
+    document.getElementById('registrationForm').addEventListener('submit', function(event){
+      event.preventDefault();
+      const first = document.getElementById('firstName');
+      const last = document.getElementById('lastName');
+      const email = document.getElementById('email');
+      const phone = document.getElementById('phone');
+      const agree = document.getElementById('agree');
+      const emailOkay = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value.trim());
+      const phoneDigits = phone.value.replace(/\D/g,'');
+      let message = '';
+      if(!first.value.trim() || !last.value.trim()) message = 'Please enter your first and last name.';
+      else if(!emailOkay) message = 'Please enter a valid email address.';
+      else if(phoneDigits.length < 10) message = 'Please enter a valid phone number.';
+      else if(!agree.checked) message = 'Please agree to the event terms to continue.';
+      if(message){
+        notice.textContent = message; notice.className = 'toast show error';
+        const target = !first.value.trim()?first:!last.value.trim()?last:!emailOkay?email:phoneDigits.length<10?phone:agree;
+        target.focus(); notice.scrollIntoView({behavior:'smooth',block:'center'}); return;
+      }
+      const selected = document.querySelector('input[name="ticket"]:checked');
+      const amount = new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(Number(selected.dataset.price)*Number(quantityInput.value));
+      notice.className = 'toast show';
+      notice.innerHTML = `<strong>You’re on the list, ${first.value.trim()}!</strong><br>Your demo registration is confirmed for ${quantityInput.value} ${Number(quantityInput.value)===1?'pass':'passes'} (${amount}). A real website would now save your registration and send a confirmation email.`;
+      notice.scrollIntoView({behavior:'smooth',block:'center'});
+      this.reset();
+      document.querySelector('input[name="ticket"][value="Standard"]').checked = true;
+      updateSummary();
+    });
+    updateSummary();
+  </script>
+</body>
+</html>

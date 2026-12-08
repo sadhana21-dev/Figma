@@ -1,0 +1,9 @@
+Before submitting:
+[ ] Fill in your name, register number, class and date in LAB_REPORT.pdf.
+[ ] Create and save the four editable Figma frames in your Figma account.
+[ ] Test the prototype links in Figma Present mode.
+[ ] If required, export the selected frame with Anima and review the output.
+[ ] Test index.html in a browser.
+[ ] Upload project files to GitHub.
+[ ] Enable GitHub Pages and verify the published website.
+[ ] Add your real GitHub, website and Figma URLs to the report/submission.
